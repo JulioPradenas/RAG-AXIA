@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "base-viva": {
+      "command": "/Users/julio/.local/bin/uv",
+      "args": [
+        "run",
+        "--directory",
+        "/Users/julio/Documents/RAG-AXIA/base-viva-demo/mcp-server",
+        "server.py"
+      ],
+      "env": {
+        "DEMO_USER": "demo.comercial@transportesandes.cl"
+      }
+    }
+  }
+}

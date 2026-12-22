@@ -1,0 +1,29 @@
+# Usuarios de demostración (identidad simulada).
+# En un cliente real esto viene del login (Microsoft Entra ID / Google Workspace);
+# aquí se usa la variable de entorno DEMO_USER para la demo.
+
+usuarios:
+  demo.comercial@transportesandes.cl:
+    nombre: "Camila Rojas"
+    cargo: "Ejecutiva Comercial"
+    grupos: [comercial]
+
+  demo.finanzas@transportesandes.cl:
+    nombre: "Rodrigo Pérez"
+    cargo: "Analista de Finanzas"
+    grupos: [finanzas]
+
+  demo.operaciones@transportesandes.cl:
+    nombre: "Paula Muñoz"
+    cargo: "Jefa de Operaciones"
+    grupos: [operaciones]
+
+  demo.gerencia@transportesandes.cl:
+    nombre: "Marcela Soto"
+    cargo: "Gerente de Personas"
+    grupos: [gerencia]
+
+  demo.gerente.general@transportesandes.cl:
+    nombre: "Andrés Díaz"
+    cargo: "Gerente General"
+    grupos: [gerencia, comercial, finanzas, operaciones]
